@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Keluarga Adrian//Undangan Aqiqah//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aqiqah-adrian-20261216@rifqymuskar.github.io
+DTSTAMP:20261212T000000Z
+DTSTART:20261216T020000Z
+DTEND:20261216T060000Z
+SUMMARY:Tasyakuran Aqiqah Andi Adrian Alkahfi Muskar
+LOCATION:Royal Spring\, Jl. Tun Abdul Razak\, Cluster Crystal Spring Blok D
+ 6 No. 26
+DESCRIPTION:Tasyakuran aqiqah Adrian. Rabu 16 Desember 2026\, 10.00–14.00
+  WITA.\nOrang tua: Andi Muh. Rifqi Muskar & Nurul Latifah Nurdin.\nLokasi:
+  https://maps.app.goo.gl/cdbvAT9gGqdKjvuR6\nKontak: Rifqy Muskar +62851598
+ 63880.
+URL:https://rifqymuskar.github.io/adrian/
+GEO:-5.186331;119.481104
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
