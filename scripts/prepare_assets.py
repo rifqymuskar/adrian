@@ -19,10 +19,10 @@ calendar = [
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Keluarga Adrian//Undangan Aqiqah//ID',
     'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
     'UID:aqiqah-adrian-20261216@rifqymuskar.github.io', 'DTSTAMP:20261212T000000Z',
-    'DTSTART:20261216T020000Z', 'DTEND:20261216T060000Z',
+    'SEQUENCE:1', 'DTSTART:20261216T030000Z', 'DTEND:20261216T060000Z',
     'SUMMARY:Tasyakuran Aqiqah Andi Adrian Alkahfi Muskar',
     'LOCATION:Royal Spring\\, Jl. Tun Abdul Razak\\, Cluster Crystal Spring Blok D6 No. 26',
-    'DESCRIPTION:Tasyakuran aqiqah Adrian. Rabu 16 Desember 2026\\, 10.00–14.00 WITA.\\nOrang tua: Andi Muh. Rifqi Muskar & Nurul Latifah Nurdin.\\nLokasi: https://maps.app.goo.gl/cdbvAT9gGqdKjvuR6\\nKontak: Rifqy Muskar +6285159863880.',
+    'DESCRIPTION:Tasyakuran aqiqah Adrian. Rabu 16 Desember 2026\\, 11.00–14.00 WITA.\\nOrang tua: Andi Muh. Rifqi Muskar & Nurul Latifah Nurdin.\\nLokasi: https://maps.app.goo.gl/cdbvAT9gGqdKjvuR6\\nKontak: Rifqy Muskar +6285159863880.',
     'URL:https://rifqymuskar.github.io/adrian/', 'GEO:-5.186331;119.481104',
     'STATUS:CONFIRMED', 'TRANSP:OPAQUE', 'END:VEVENT', 'END:VCALENDAR',
 ]
@@ -45,7 +45,7 @@ share = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" vi
 <text x="600" y="347" font-family="Georgia" font-size="58">Alkahfi Muskar</text>
 <rect x="333" y="389" width="534" height="68" rx="34" fill="#527c9e"/>
 <text x="600" y="434" font-family="Arial" font-size="32" font-weight="bold" fill="#ffffff">16 Desember 2026</text>
-<text x="600" y="501" font-family="Arial" font-size="22" fill="#52708a">Rabu · 10.00–14.00 WITA</text>
+<text x="600" y="501" font-family="Arial" font-size="22" fill="#52708a">Rabu · 11.00–14.00 WITA</text>
 <text x="600" y="542" font-family="Georgia" font-size="25">Royal Spring</text>
 </g></svg>'''
 # Set alignment on each text element for consistent SVG-to-PNG export.

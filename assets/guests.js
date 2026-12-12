@@ -48,7 +48,7 @@ globalThis.AdrianGuests = (() => {
     const message = 'Halo ' + greeting + ',\n\n' +
       'Dengan penuh syukur, kami mengundang ' + (person ? 'Anda' : 'rekan-rekan') +
       ' untuk hadir dalam tasyakuran aqiqah putra pertama kami, *Andi Adrian Alkahfi Muskar*.\n\n' +
-      '*Rabu, 16 Desember 2026*\n10.00–14.00 WITA\nRoyal Spring, Cluster Crystal Spring Blok D6 No. 26\n\n' +
+      '*Rabu, 16 Desember 2026*\n11.00–14.00 WITA\nRoyal Spring, Cluster Crystal Spring Blok D6 No. 26\n\n' +
       'Undangan dan petunjuk arah\n' + url + '\n\n' +
       'Kami berharap bisa berbagi kebahagiaan ini bersama ' + (person ? 'Anda' : 'rekan-rekan') +
       '.\n\nSalam hangat,\nRifqy Muskar & Nurul Latifah';

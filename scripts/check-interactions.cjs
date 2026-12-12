@@ -31,7 +31,7 @@ function setup({ time, query = '', clipboard = 'ok', fallback = false } = {}) {
     const a = makeElement(); a.attrs.href = href; return a;
   });
   get('.bottom-nav').querySelectorAll = () => anchors;
-  let current = Date.parse(time || '2026-12-15T10:00:00+08:00');
+  let current = Date.parse(time || '2026-12-15T11:00:00+08:00');
   const timeouts = [];
   let interval;
   let clipboardValue;
@@ -79,7 +79,7 @@ function setup({ time, query = '', clipboard = 'ok', fallback = false } = {}) {
   assert.equal(app.get('#undangan').attrs['aria-hidden'], undefined);
   assert.equal(app.get('#undangan').focused, true);
   assert.equal(app.get('.bottom-nav').hidden, false);
-  app.setTime('2026-12-16T10:00:00+08:00');
+  app.setTime('2026-12-16T11:00:00+08:00');
   assert.equal(app.get('.countdown').hidden, true);
   assert.match(app.get('#event-phase').textContent, /Hari bahagia/);
   app.setTime('2026-12-16T14:00:00+08:00');

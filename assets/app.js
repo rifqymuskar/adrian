@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const START = Date.parse('2026-12-16T10:00:00+08:00');
+  const START = Date.parse('2026-12-16T11:00:00+08:00');
   const END = Date.parse('2026-12-16T14:00:00+08:00');
   const ACCOUNT = '7890979348';
   const cover = document.querySelector('#sampul');

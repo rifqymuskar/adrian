@@ -6,7 +6,7 @@ Website statis bertema **Biru Teddy**. HTML, CSS, dan JavaScript tanpa proses bu
 
 - Anak: **Andi Adrian Alkahfi Muskar**, putra pertama, lahir 26 November 2026.
 - Orang tua: **Andi Muh. Rifqi Muskar** dan **Nurul Latifah Nurdin**.
-- Acara: **Rabu, 16 Desember 2026, 10.00–14.00 WITA (UTC+08:00)**.
+- Acara: **Rabu, 16 Desember 2026, 11.00–14.00 WITA (UTC+08:00)**.
 - Tempat: **Royal Spring**, Jl. Tun Abdul Razak, Cluster Crystal Spring Blok D6 No. 26.
 - Lokasi asli: https://maps.app.goo.gl/cdbvAT9gGqdKjvuR6. Redirect tautan mengarah ke koordinat **-5.186331, 119.481104**.
 - Tanda kasih: **BCA 7890979348**, a.n. **ANDI MUH RIFQI MUSKAR**.
@@ -44,7 +44,7 @@ Contoh tautan undangan: `https://rifqymuskar.github.io/adrian/?to=Bapak%20Andi%2
 - `assets/app.js`: personalisasi, buka undangan, countdown WITA, salin rekening.
 - `assets/teddy.svg`, `favicon.svg`, `share.png`: ilustrasi lokal dan gambar pratinjau tautan.
 - `assets/aqiqah-adrian-16-desember-2026-v2.png`: gambar berbagi aktif (1200 × 630); judul aqiqah, nama lengkap, dan tanggal diperbesar serta diletakkan di tengah.
-- `assets/aqiqah-adrian.ics`: kalender 10.00–14.00 WITA (02.00–06.00 UTC).
+- `assets/aqiqah-adrian.ics`: kalender 11.00–14.00 WITA (03.00–06.00 UTC).
 
 Jika tanggal/jam berubah, sesuaikan HTML, konstanta START/END di JavaScript, kalender ICS, serta gambar berbagi. Jika rekening berubah, sesuaikan tampilan HTML dan konstanta ACCOUNT di JavaScript.
 
@@ -54,7 +54,7 @@ Peta memerlukan koneksi ke Google Maps. Tombol petunjuk arah dan tautan lokasi t
 
 - `node --check assets/app.js`
 - `node scripts/check-interactions.cjs` — logika countdown sebelum/saat/setelah acara, nama tamu sebagai teks, buka sampul, serta salin rekening berhasil/ditolak.
-- `python scripts/check-content.py` — konten final, ID unik, tautan lokal, SVG, serta kalender 10.00–14.00 WITA.
+- `python scripts/check-content.py` — konten final, ID unik, tautan lokal, SVG, serta kalender 11.00–14.00 WITA.
 
 Pengujian logika memakai DOM simulasi, bukan browser nyata. Pemeriksaan visual ponsel/desktop, pemuatan iframe Google Maps, impor kalender pada perangkat, dan pratinjau WhatsApp belum terverifikasi karena alat browser lokal tidak berhasil tersambung/merespons pada sesi implementasi. Website belum dipublikasikan.
 
