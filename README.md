@@ -37,6 +37,7 @@ Contoh tautan undangan: `https://rifqymuskar.github.io/adrian/?to=Bapak%20Andi%2
 - `assets/style.css`: tampilan responsif, sampul, navigasi, dan dukungan pengurangan animasi.
 - `assets/app.js`: personalisasi, buka undangan, countdown WITA, salin rekening.
 - `assets/teddy.svg`, `favicon.svg`, `share.png`: ilustrasi lokal dan gambar pratinjau tautan.
+- `assets/aqiqah-adrian-16-desember-2026-v2.png`: gambar berbagi aktif (1200 × 630); judul aqiqah, nama lengkap, dan tanggal diperbesar serta diletakkan di tengah.
 - `assets/aqiqah-adrian.ics`: kalender 10.00–14.00 WITA (02.00–06.00 UTC).
 
 Jika tanggal/jam berubah, sesuaikan HTML, konstanta START/END di JavaScript, kalender ICS, serta gambar berbagi. Jika rekening berubah, sesuaikan tampilan HTML dan konstanta ACCOUNT di JavaScript.
@@ -50,3 +51,9 @@ Peta memerlukan koneksi ke Google Maps. Tombol petunjuk arah dan tautan lokasi t
 - `python scripts/check-content.py` — konten final, ID unik, tautan lokal, SVG, serta kalender 10.00–14.00 WITA.
 
 Pengujian logika memakai DOM simulasi, bukan browser nyata. Pemeriksaan visual ponsel/desktop, pemuatan iframe Google Maps, impor kalender pada perangkat, dan pratinjau WhatsApp belum terverifikasi karena alat browser lokal tidak berhasil tersambung/merespons pada sesi implementasi. Website belum dipublikasikan.
+
+## Pembaruan pratinjau tautan
+
+Unggah ulang `index.html` dan `assets/aqiqah-adrian-16-desember-2026-v2.png`, atau gunakan isi paket ZIP terbaru. Metadata Open Graph dan Twitter Card kini memakai judul **Undangan Aqiqah Andi Adrian Alkahfi Muskar — 16 Desember 2026**. Tanggal, jam WITA, dan lokasi diletakkan di awal deskripsi. Gambar menggunakan URL baru untuk membedakannya dari gambar versi pertama.
+
+Perubahan lokal belum mengubah website yang sudah diunggah. Setelah deployment, bagikan ulang tautan dan periksa hasilnya di aplikasi tujuan. Panjang teks yang ditampilkan, bentuk thumbnail, dan penyegaran cache ditentukan masing-masing aplikasi; metadata tidak dapat memaksa layout identik di semua aplikasi. Bila Facebook masih menampilkan versi lama, periksa URL melalui https://developers.facebook.com/tools/debug/ dan gunakan fasilitas penyegaran yang tersedia. Preview aplikasi pesan belum diuji langsung pada sesi perubahan metadata ini.

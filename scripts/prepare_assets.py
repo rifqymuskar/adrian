@@ -32,23 +32,35 @@ teddy = ET.parse(assets / 'teddy.svg').getroot()
 ET.register_namespace('', 'http://www.w3.org/2000/svg')
 art = ''.join(ET.tostring(child, encoding='unicode') for child in teddy if not child.tag.endswith('title'))
 share = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-<rect width="1200" height="630" fill="#e7eff5"/><rect x="22" y="22" width="1156" height="586" rx="16" fill="none" stroke="#c9d9e5"/>
-<g transform="translate(40 77) scale(1.18)">{art}</g>
+<rect width="1200" height="630" fill="#e5eef6"/>
+<rect x="20" y="20" width="1160" height="590" rx="26" fill="none" stroke="#bccfdf"/>
+<rect x="260" y="45" width="680" height="540" rx="34" fill="#f8fafc"/>
+<g transform="translate(-42 190) scale(.72)">{art}</g>
+<g transform="translate(925 190) scale(.72)">{art}</g>
 <g text-anchor="middle" fill="#294761">
-<text x="836" y="156" font-family="Arial" font-size="13" letter-spacing="3">UNDANGAN TASYAKURAN AQIQAH</text>
-<text x="836" y="253" font-family="Georgia" font-size="63">Andi Adrian</text>
-<text x="836" y="318" font-family="Georgia" font-size="48">Alkahfi Muskar</text>
-<path d="M786 359h100" stroke="#a5becf"/>
-<text x="836" y="407" font-family="Georgia" font-size="26">Rabu, 16 Desember 2026</text>
-<text x="836" y="447" font-family="Arial" font-size="18" fill="#60798d">10.00–14.00 WITA · Royal Spring</text>
-<text x="836" y="523" font-family="Arial" font-size="11" letter-spacing="2" fill="#60798d">DENGAN CINTA, KELUARGA ADRIAN</text>
+<text x="600" y="105" font-family="Arial" font-size="18" letter-spacing="4" fill="#527c9e">UNDANGAN TASYAKURAN</text>
+<text x="600" y="178" font-family="Georgia" font-size="68" letter-spacing="4">AQIQAH</text>
+<path d="M545 207h110" stroke="#b18d6c" stroke-width="2"/>
+<text x="600" y="281" font-family="Georgia" font-size="60">Andi Adrian</text>
+<text x="600" y="347" font-family="Georgia" font-size="58">Alkahfi Muskar</text>
+<rect x="333" y="389" width="534" height="68" rx="34" fill="#527c9e"/>
+<text x="600" y="434" font-family="Arial" font-size="32" font-weight="bold" fill="#ffffff">16 Desember 2026</text>
+<text x="600" y="501" font-family="Arial" font-size="22" fill="#52708a">Rabu · 10.00–14.00 WITA</text>
+<text x="600" y="542" font-family="Georgia" font-size="25">Royal Spring</text>
 </g></svg>'''
+# Set alignment on each text element for consistent SVG-to-PNG export.
+share_tree = ET.fromstring(share)
+for element in share_tree.iter('{http://www.w3.org/2000/svg}text'):
+    element.set('text-anchor', 'middle')
+share = ET.tostring(share_tree, encoding='unicode')
 (assets / 'share.svg').write_text(share, encoding='utf-8')
 try:
     import pymupdf
     with pymupdf.open(assets / 'share.svg') as doc:
         with pymupdf.open(stream=doc.convert_to_pdf(), filetype='pdf') as rendered:
             rendered[0].get_pixmap().save(assets / 'share.png')
+    # A new image URL lets crawlers distinguish this design from the first preview.
+    (assets / 'aqiqah-adrian-16-desember-2026-v2.png').write_bytes((assets / 'share.png').read_bytes())
     print('Calendar, social SVG and PNG generated.')
 except ImportError:
     print('Calendar and social SVG generated; existing share.png retained. PNG export requires PyMuPDF.')
