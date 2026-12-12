@@ -3,7 +3,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
-const script = fs.readFileSync(path.join(__dirname, '../assets/app.js'), 'utf8');
+const script = ['guests.js', 'app.js'].map(file =>
+  fs.readFileSync(path.join(__dirname, '../assets', file), 'utf8')).join('\n');
 
 function makeElement() {
   return {
@@ -60,6 +61,13 @@ function setup({ time, query = '', clipboard = 'ok', fallback = false } = {}) {
 
 (async () => {
   const app = setup();
+  const group = setup({ query: '?to=finance-accounting-tax-lt8' });
+  assert.equal(group.guest.textContent, 'Dept. Finance Accounting & Tax');
+  assert.equal(group.get('#guest-location').textContent, 'Lt. 8 Galesong Building');
+  assert.equal(setup({ query: '?to=kak-alif-finance-lt.9' }).guest.textContent, 'Kak Alif');
+  assert.equal(setup({ query: '?to=pak-andi-dan-keluarga' }).guest.textContent, 'Pak Andi dan Keluarga');
+  assert.equal(setup({ query: '?to=pak-andi-finance-accounting-tax-lt8' }).guest.textContent, 'Pak Andi');
+  assert.equal(setup({ query: '?to=Ibu+Nurul+%26+Keluarga' }).guest.textContent, 'Ibu Nurul & Keluarga');
   assert.equal(app.get('#count-days').textContent, '01');
   assert.equal(app.get('#count-hours').textContent, '00');
   assert.equal(app.get('#countdown-wrap').hidden, false);

@@ -1,3 +1,5 @@
 __pycache__/
 .preview/
 *.log
+/generator.html
+/outputs/

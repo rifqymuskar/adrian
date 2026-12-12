@@ -11,3 +11,7 @@
 @media(max-height:740px) and (max-width:900px){.cover-art img{width:160px}.cover-art>.eyebrow{display:none}.cover h1{font-size:37px;margin-top:7px}.cover .tiny-divider{margin:13px 0}.guest-card{margin:15px 0 13px;padding:11px}.cover-footer{margin-top:16px}.cover-note{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{body{background:#fff}.cover,.desktop-keepsake,.bottom-nav,.hero-link,.button,.map-source,.map-frame,.countdown-wrap{display:none!important}.invitation-layout{display:block;max-width:650px}main{box-shadow:none}.hero{padding-top:0}.hero-teddy{width:160px;margin:0 auto}.section{padding:22px}.section,.bank-card{break-inside:avoid}.closing{padding:25px}.closing>img{display:none}}
+.guest-card #guest-location{font-size:13px;margin:4px 0 8px;color:#3d6485}
+.guest-card strong[data-guest]{text-wrap:balance;line-height:1.25}
+.cover-inner .cover-content{min-width:0}
+@media(max-width:420px){.guest-card strong[data-guest]{font-size:clamp(18px,5.3vw,21px)}}

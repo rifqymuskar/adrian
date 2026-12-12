@@ -12,10 +12,17 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // Guest names remain plain text, including when a link contains HTML characters.
-  const guest = (new URLSearchParams(window.location.search).get('to') || '')
-    .replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g, '')
-    .trim().slice(0, 100);
-  if (guest) document.querySelectorAll('[data-guest]').forEach(el => { el.textContent = guest; });
+  const token = new URLSearchParams(window.location.search).get('to');
+  const guest = globalThis.AdrianGuests?.resolve(token);
+  if (guest?.name) {
+    document.querySelector('#guest-intro').textContent = guest.group ? 'Kepada Yth. Rekan-rekan' : 'Kepada Yth.';
+    document.querySelectorAll('[data-guest]').forEach(el => { el.textContent = guest.name; });
+    if (guest.group) {
+      const location = document.querySelector('#guest-location');
+      location.textContent = guest.group.location;
+      location.hidden = false;
+    }
+  }
 
   let opened = false;
   openButton.addEventListener('click', event => {

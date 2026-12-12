@@ -14,6 +14,12 @@ Website statis bertema **Biru Teddy**. HTML, CSS, dan JavaScript tanpa proses bu
 
 ## Preview
 
+Buka `generator.html` langsung dari folder proyek untuk membuat undangan personal. Pilih departemen dan kosongkan nama untuk grup, atau isi nama beserta sapaannya untuk perorangan. Pilih **Salin tautan**, **Salin pesan**, atau **Pilih penerima di WhatsApp** untuk membuka draf. Pilih grup yang sesuai sebelum mengirim.
+
+Tautan standar menggunakan nama lengkap agar bisa dipakai di versi lama. Setelah mengunggah versi baru, aktifkan **Gunakan tautan pendek** untuk memakai kode seperti `?to=finance-lt9` atau `?to=kak-alif-finance-lt9`. Sampul juga mengenali `?to=kak-alif-finance-lt.9` sebagai Kak Alif. Daftar departemen ada di `assets/guests.js`.
+
+Generator lokal dan lembar pengiriman Excel tidak disertakan dalam ZIP publik. Untuk menerbitkan versi baru, gunakan seluruh isi `adrian-github-pages.zip`, termasuk `assets/guests.js`.
+
 Buka `index.html`, atau jalankan `python scripts/preview.py` dari folder proyek, lalu buka `http://127.0.0.1:4173/adrian/`. Server preview hanya menyajikan halaman undangan dan aset publiknya.
 
 Contoh nama tamu: `http://127.0.0.1:4173/?to=Bapak%20Adrian%20%26%20Keluarga`. Nama dibaca sebagai teks, bukan HTML. Tanpa parameter, sampul menampilkan “Tamu Undangan”.
